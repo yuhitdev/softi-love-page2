@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Softi Love Page</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="slide active tulip-bg" id="slide1">
+    <h1>Happy GF Day, Softi! 💖</h1>
+    <p>From the bottom of my heart, this is all for you.</p>
+    <button onclick="nextSlide()">Next 🌷</button>
+  </div>
+
+  <div class="slide tulip-bg" id="slide2">
+    <h1>Question 1</h1>
+    <p>Softi, do you know how special you are?</p>
+    <button onclick="nextSlide()">Of course I do 💁‍♀️</button>
+  </div>
+
+  <div class="slide tulip-bg" id="slide3">
+    <h1>Question 2</h1>
+    <p>Will you always be my haapo? 🐰</p>
+    <button onclick="nextSlide()">Forever and ever 🫶</button>
+  </div>
+
+  <div class="slide tulip-bg" id="slide4">
+    <h1>Last One...</h1>
+    <p>Softi, do you love me as much as I love you?</p>
+    <button onclick="nextSlide()">Yes, more than that 💌</button>
+  </div>
+
+  <div class="slide tulip-bg" id="slide5">
+    <h1>Haapo Mode Activated 💕</h1>
+    <p id="haapoText">You make my world bloom like tulips 🌷</p>
+    <button onclick="playHaapo()">Say Haapo 💓</button>
+  </div>
+
+  <!-- 🎶 Background Music + Volume Control -->
+  <div class="music-player">
+    <audio id="bg-music" autoplay loop>
+      <source src="https://dl.sndup.net/cnct/Until%20I%20Found%20You%20-%20Stephen%20Sanchez%20%28slowed%20reverb%29.mp3" type="audio/mpeg">
+      Your browser does not support the audio element.
+    </audio>
+    <label for="volumeControl">🎵 Volume:</label>
+    <input type="range" id="volumeControl" min="0" max="1" step="0.01" value="0.5">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,85 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(to right, #ffe6f0, #ffccff);
+  font-family: 'Comic Sans MS', cursive;
+  color: #660066;
+  overflow-x: hidden;
+  min-height: 100vh;
+  position: relative;
+}
+
+.tulip-bg {
+  background-image: url('https://images.unsplash.com/photo-1554109489-4c8b80a0b9a6');
+  background-size: cover;
+  background-position: center;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+}
+
+.slide {
+  display: none;
+  height: 100vh;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+  padding: 20px;
+}
+
+.slide.active {
+  display: flex;
+}
+
+h1 {
+  font-size: 2.5em;
+  color: #d63384;
+}
+
+p {
+  font-size: 1.2em;
+  color: #4b004b;
+}
+
+button {
+  padding: 12px 25px;
+  font-size: 1em;
+  margin-top: 20px;
+  background-color: #ff66b2;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+
+button:hover {
+  background-color: #e60073;
+  transform: scale(1.1);
+}
+
+.music-player {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: rgba(255, 255, 255, 0.7);
+  padding: 10px 15px;
+  border-radius: 20px;
+  box-shadow: 0 0 10px rgba(255, 105, 180, 0.5);
+  font-family: 'Comic Sans MS', cursive;
+  font-size: 1em;
+  z-index: 999;
+}
+
+input[type="range"] {
+  accent-color: #ff69b4;
+  margin-left: 10px;
+}
